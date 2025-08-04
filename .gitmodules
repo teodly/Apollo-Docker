@@ -1,0 +1,4 @@
+[submodule "Apollo"]
+	path = Apollo
+	url = https://github.com/teodly/Apollo
+	branch = dev
